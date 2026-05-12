@@ -1,0 +1,21 @@
+# Ignore datasets and common large data files
+*.csv
+*.csv.gz
+*.parquet
+*.zip
+*.tar.gz
+*.h5
+*.npy
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Ignore any data/ directory
+data/
